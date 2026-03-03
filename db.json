@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": "7e1a",
+      "title": "Nisanur SARI",
+      "body": "ilk post isteğim",
+      "userId": 1
+    },
+    {
+      "id": "3ebd",
+      "title": "Gözde ERASLAN",
+      "body": "ilk post isteğim",
+      "userId": 3
+    },
+    {
+      "id": "c721",
+      "title": "postman deneme",
+      "body": "Copy and 📋 Paste Emoji 👍 No apps required",
+      "userId": 1
+    }
+  ]
+}

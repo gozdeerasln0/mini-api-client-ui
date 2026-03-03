@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini API İstemcisi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="container">
+    <h1>Mini API İstemcisi</h1>
+    <p>GET / POST / PATCH / DELETE işlemleri</p>
+  </header>
+
+  <main class="container grid">
+
+    <section class="card">
+      <h2>İşlemler</h2>
+
+      <label>Base URL</label>
+      <input id="baseUrl" />
+
+      <button id="btnGetPosts">GET Posts</button>
+
+      <label>Post ID</label>
+      <input id="postId" type="text" value="1" />
+
+      <button id="btnGetPost">GET Post By ID</button>
+
+      <hr>
+
+      <h3>Yeni Post Oluştur</h3>
+
+      <label>Title</label>
+      <input id="title" type="text" placeholder="Title" value="postman deneme" />
+
+      <label>Body</label>
+      <textarea id="body" placeholder="Body">ilk post isteğim</textarea>
+
+      <label>User ID</label>
+      <input id="userId" type="number" value="1" min="1" />
+
+      <button id="btnCreate">POST Create</button>
+
+      <hr>
+
+      <h3>Güncelle / Sil</h3>
+
+      <label>New Title</label>
+      <input id="patchTitle" type="text" value="updated title" />
+
+      <button id="btnUpdate">PATCH Update</button>
+      <button id="btnDelete">DELETE Post</button>
+    </section>
+
+    <section class="card">
+      <h2>Sonuç</h2>
+      <div class="meta">
+      <span id="statusBadge" class="badge">Status: -</span>
+      <span id="timeBadge" class="badge">Time: -</span>
+  </div>
+
+      <pre id="output">{}</pre>
+      <h3>Liste (GET Posts)</h3>
+      <ul id="listOut" class="list"></ul>
+
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* Genel */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffe4ec, #fff0f5);
+  margin: 0;
+  padding: 40px 20px;
+  color: #4b1d3f;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(255, 105, 180, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Başlıklar */
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  color: #be185d;
+}
+
+h2 {
+  margin-top: 0;
+  color: #db2777;
+}
+
+/* Form */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #f9a8d4;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px rgba(236,72,153,0.2);
+}
+
+/* Butonl*
